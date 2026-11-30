@@ -16,5 +16,8 @@
     "objection letter",
     "compliance"
   ],
-  "privacyPolicyUrl": "https://objection-forecast.vercel.app/privacy"
+  "privacyPolicyUrl": "https://objection-forecast.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://objection-forecast.vercel.app/support",
+  "documentationUrl": "https://objection-forecast.vercel.app/docs"
 }

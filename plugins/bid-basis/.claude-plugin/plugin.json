@@ -16,5 +16,8 @@
     "davis-bacon",
     "ppi"
   ],
-  "privacyPolicyUrl": "https://bid-basis.vercel.app/privacy"
+  "privacyPolicyUrl": "https://bid-basis.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://bid-basis.vercel.app/support",
+  "documentationUrl": "https://bid-basis.vercel.app/docs"
 }

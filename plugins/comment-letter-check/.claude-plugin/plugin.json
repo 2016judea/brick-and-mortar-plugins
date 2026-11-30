@@ -16,5 +16,8 @@
     "10-k",
     "securities"
   ],
-  "privacyPolicyUrl": "https://comment-letter-check.vercel.app/privacy"
+  "privacyPolicyUrl": "https://comment-letter-check.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://comment-letter-check.vercel.app/support",
+  "documentationUrl": "https://comment-letter-check.vercel.app/docs"
 }

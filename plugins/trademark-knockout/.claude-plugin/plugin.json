@@ -16,5 +16,8 @@
     "knockout search",
     "naming"
   ],
-  "privacyPolicyUrl": "https://trademark-knockout.vercel.app/privacy"
+  "privacyPolicyUrl": "https://trademark-knockout.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://trademark-knockout.vercel.app/support",
+  "documentationUrl": "https://trademark-knockout.vercel.app/docs"
 }

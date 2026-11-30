@@ -16,5 +16,8 @@
     "irs",
     "tax exempt"
   ],
-  "privacyPolicyUrl": "https://exempt-precheck.vercel.app/privacy"
+  "privacyPolicyUrl": "https://exempt-precheck.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://exempt-precheck.vercel.app/support",
+  "documentationUrl": "https://exempt-precheck.vercel.app/docs"
 }

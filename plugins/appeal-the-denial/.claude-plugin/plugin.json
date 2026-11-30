@@ -16,5 +16,6 @@
     "prior authorization",
     "external review"
   ],
-  "privacyPolicyUrl": "https://appeal-the-denial.vercel.app/privacy.html"
+  "privacyPolicyUrl": "https://appeal-the-denial.vercel.app/privacy.html",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins"
 }

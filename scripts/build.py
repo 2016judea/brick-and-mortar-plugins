@@ -99,7 +99,14 @@ def main():
             "license": "LicenseRef-All-Rights-Reserved",
             "keywords": p["keywords"],
             "privacyPolicyUrl": p["privacy"],
+            "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
         }
+        if p["support"].startswith("http"):
+            manifest["supportUrl"] = p["support"]
+        if p.get("docs"):
+            manifest["documentationUrl"] = p["docs"]
+        if p.get("terms"):
+            manifest["termsOfServiceUrl"] = p["terms"]
         write(d / ".claude-plugin" / "plugin.json", json.dumps(manifest, indent=2) + "\n")
         mcp = {"mcpServers": {p["name"]: {"type": "http", "url": p["url"]}}}
         write(d / ".mcp.json", json.dumps(mcp, indent=2) + "\n")

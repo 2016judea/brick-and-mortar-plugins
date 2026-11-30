@@ -16,5 +16,8 @@
     "hardware",
     "rf exposure"
   ],
-  "privacyPolicyUrl": "https://radio-precheck.vercel.app/privacy"
+  "privacyPolicyUrl": "https://radio-precheck.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://radio-precheck.vercel.app/support",
+  "documentationUrl": "https://radio-precheck.vercel.app/docs"
 }

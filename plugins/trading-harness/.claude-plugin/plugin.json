@@ -16,5 +16,6 @@
     "sec filings",
     "portfolio"
   ],
-  "privacyPolicyUrl": "https://trading-harness-mcp.vercel.app/privacy"
+  "privacyPolicyUrl": "https://trading-harness-mcp.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins"
 }

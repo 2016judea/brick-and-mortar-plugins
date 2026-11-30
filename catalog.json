@@ -29,7 +29,8 @@
     "print",
     "public domain art",
     "newsletter"
-   ]
+   ],
+   "terms": "https://substack-magazine.vercel.app/terms"
   },
   {
    "name": "appeal-the-denial",
@@ -65,7 +66,8 @@
     "prevailing wage",
     "davis-bacon",
     "ppi"
-   ]
+   ],
+   "docs": "https://bid-basis.vercel.app/docs"
   },
   {
    "name": "trademark-knockout",
@@ -83,7 +85,8 @@
     "uspto",
     "knockout search",
     "naming"
-   ]
+   ],
+   "docs": "https://trademark-knockout.vercel.app/docs"
   },
   {
    "name": "predicate-finder",
@@ -101,7 +104,8 @@
     "medical device",
     "predicate",
     "regulatory affairs"
-   ]
+   ],
+   "docs": "https://predicatefinder.vercel.app/docs"
   },
   {
    "name": "export-classify",
@@ -119,7 +123,8 @@
     "ear",
     "itar",
     "trade compliance"
-   ]
+   ],
+   "docs": "https://export-classify.vercel.app/docs"
   },
   {
    "name": "h2a-precheck",
@@ -137,7 +142,8 @@
     "job order",
     "aewr",
     "agriculture"
-   ]
+   ],
+   "docs": "https://h2a-precheck.vercel.app/docs"
   },
   {
    "name": "label-precheck",
@@ -156,7 +162,8 @@
     "wine",
     "spirits",
     "beer"
-   ]
+   ],
+   "docs": "https://label-precheck.vercel.app/docs"
   },
   {
    "name": "objection-forecast",
@@ -174,7 +181,8 @@
     "serff",
     "objection letter",
     "compliance"
-   ]
+   ],
+   "docs": "https://objection-forecast.vercel.app/docs"
   },
   {
    "name": "criteria-check",
@@ -192,7 +200,8 @@
     "immigration",
     "uscis",
     "aao"
-   ]
+   ],
+   "docs": "https://criteria-check.vercel.app/docs"
   },
   {
    "name": "radio-precheck",
@@ -210,7 +219,8 @@
     "certification",
     "hardware",
     "rf exposure"
-   ]
+   ],
+   "docs": "https://radio-precheck.vercel.app/docs"
   },
   {
    "name": "trading-harness",
@@ -246,7 +256,8 @@
     "form 1023",
     "irs",
     "tax exempt"
-   ]
+   ],
+   "docs": "https://exempt-precheck.vercel.app/docs"
   },
   {
    "name": "travel-intelligence",
@@ -264,7 +275,9 @@
     "itinerary",
     "hotels",
     "europe"
-   ]
+   ],
+   "docs": "https://travelintelligence.vercel.app/docs",
+   "terms": "https://travelintelligence.vercel.app/terms"
   },
   {
    "name": "comment-letter-check",
@@ -282,7 +295,8 @@
     "disclosure",
     "10-k",
     "securities"
-   ]
+   ],
+   "docs": "https://comment-letter-check.vercel.app/docs"
   }
  ]
 }

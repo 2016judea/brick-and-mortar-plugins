@@ -16,5 +16,8 @@
     "itar",
     "trade compliance"
   ],
-  "privacyPolicyUrl": "https://export-classify.vercel.app/privacy"
+  "privacyPolicyUrl": "https://export-classify.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://export-classify.vercel.app/support",
+  "documentationUrl": "https://export-classify.vercel.app/docs"
 }

@@ -16,5 +16,9 @@
     "hotels",
     "europe"
   ],
-  "privacyPolicyUrl": "https://travelintelligence.vercel.app/privacy"
+  "privacyPolicyUrl": "https://travelintelligence.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://travelintelligence.vercel.app/support",
+  "documentationUrl": "https://travelintelligence.vercel.app/docs",
+  "termsOfServiceUrl": "https://travelintelligence.vercel.app/terms"
 }

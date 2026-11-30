@@ -16,5 +16,8 @@
     "predicate",
     "regulatory affairs"
   ],
-  "privacyPolicyUrl": "https://predicatefinder.vercel.app/privacy"
+  "privacyPolicyUrl": "https://predicatefinder.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://predicatefinder.vercel.app/support",
+  "documentationUrl": "https://predicatefinder.vercel.app/docs"
 }

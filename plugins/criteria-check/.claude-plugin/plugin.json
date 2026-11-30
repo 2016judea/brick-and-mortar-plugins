@@ -16,5 +16,8 @@
     "uscis",
     "aao"
   ],
-  "privacyPolicyUrl": "https://criteria-check.vercel.app/privacy"
+  "privacyPolicyUrl": "https://criteria-check.vercel.app/privacy",
+  "repository": "https://github.com/2016judea/brick-and-mortar-plugins",
+  "supportUrl": "https://criteria-check.vercel.app/support",
+  "documentationUrl": "https://criteria-check.vercel.app/docs"
 }
