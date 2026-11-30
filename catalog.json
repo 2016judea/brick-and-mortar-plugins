@@ -6,99 +6,283 @@
   "description": "Brick & Mortar plugins for Claude: each one pairs a Brick & Mortar connector with skills that say how to use it well."
  },
  "external": [
-  {"name": "fair-line", "repo": "2016judea/fair-line-plugin",
-   "description": "Is this NFL line worth it, and is this trend real or noise. Skills plus the Fair Line connector."}
+  {
+   "name": "fair-line",
+   "repo": "2016judea/fair-line-plugin",
+   "description": "Is this NFL line worth it, and is this trend real or noise. Skills plus the Fair Line connector."
+  }
  ],
  "plugins": [
-  {"name": "substack-in-print", "title": "Substack in Print", "url": "https://substack-magazine.vercel.app/mcp", "site": "https://substack-magazine.vercel.app",
-   "support": "https://substack-magazine.vercel.app/support", "privacy": "https://substack-magazine.vercel.app/privacy",
+  {
+   "name": "substack-in-print",
+   "title": "Substack in Print",
+   "url": "https://substack-magazine.vercel.app/mcp",
+   "site": "https://substack-magazine.vercel.app",
+   "support": "https://substack-magazine.vercel.app/support",
+   "privacy": "https://substack-magazine.vercel.app/privacy",
    "short": "Turn a Substack into a printed magazine with a public-domain artist in residence.",
    "about": "Substack in Print reads a writer's public Substack archive, helps choose the essays that read best on paper, puts forward three public-domain artists whose work fits what the writer covers, and lays the issue out as a stapled print magazine the writer can page through and order. The plugin adds the editor's sequence and the bar for a good issue; the connector does the reading, pricing and layout.",
    "independent": "Independent; not affiliated with Substack.",
-   "keywords": ["substack", "magazine", "print", "public domain art", "newsletter"]},
-  {"name": "appeal-the-denial", "title": "Appeal the Denial", "url": "https://appeal-the-denial.vercel.app/mcp", "site": "https://appeal-the-denial.vercel.app",
-   "support": "mailto:aidan@brickandmortar.dev", "privacy": "https://appeal-the-denial.vercel.app/privacy.html",
+   "keywords": [
+    "substack",
+    "magazine",
+    "print",
+    "public domain art",
+    "newsletter"
+   ]
+  },
+  {
+   "name": "appeal-the-denial",
+   "title": "Appeal the Denial",
+   "url": "https://appeal-the-denial.vercel.app/mcp",
+   "site": "https://appeal-the-denial.vercel.app",
+   "support": "mailto:aidan@brickandmortar.dev",
+   "privacy": "https://appeal-the-denial.vercel.app/privacy.html",
    "short": "Read a health insurance denial and get every appeal deadline and a draft appeal letter.",
    "about": "Appeal the Denial reads a health insurance denial letter or EOB and returns what was denied, the plan type, the appeal path, every deadline with the regulation behind it, and a draft appeal letter. The plugin adds the order of work: read the letter, put the deadlines first, ask for the claim file, then draft the letter, with the clinical argument left to the person's own doctor. Not legal or medical advice.",
    "independent": "Independent; not affiliated with any insurer or government agency.",
-   "keywords": ["health insurance", "denial", "appeal", "prior authorization", "external review"]},
-  {"name": "bid-basis", "title": "Bid Basis", "url": "https://bid-basis.vercel.app/mcp", "site": "https://bid-basis.vercel.app",
-   "support": "https://bid-basis.vercel.app/support", "privacy": "https://bid-basis.vercel.app/privacy",
+   "keywords": [
+    "health insurance",
+    "denial",
+    "appeal",
+    "prior authorization",
+    "external review"
+   ]
+  },
+  {
+   "name": "bid-basis",
+   "title": "Bid Basis",
+   "url": "https://bid-basis.vercel.app/mcp",
+   "site": "https://bid-basis.vercel.app",
+   "support": "https://bid-basis.vercel.app/support",
+   "privacy": "https://bid-basis.vercel.app/privacy",
    "short": "Check a construction estimate against prevailing wages, producer price indexes and tariffs, with a cited backup sheet.",
    "about": "Bid Basis is the public-record layer under a construction estimate: Davis-Bacon prevailing wages, BLS market wages, BLS producer price indexes for materials, and Section 232 tariff actions. The plugin adds an estimator's review: check every line, drill into each flag, escalate stale prices, then write a backup sheet where every number carries its record. A free Bid Basis account is needed; sign in when Claude asks.",
    "independent": "Independent; not affiliated with the U.S. Department of Labor or the Bureau of Labor Statistics.",
-   "keywords": ["construction", "estimating", "prevailing wage", "davis-bacon", "ppi"]},
-  {"name": "trademark-knockout", "title": "Trademark Knockout", "url": "https://trademark-knockout.vercel.app/mcp", "site": "https://trademark-knockout.vercel.app",
-   "support": "https://trademark-knockout.vercel.app/support", "privacy": "https://trademark-knockout.vercel.app/privacy",
+   "keywords": [
+    "construction",
+    "estimating",
+    "prevailing wage",
+    "davis-bacon",
+    "ppi"
+   ]
+  },
+  {
+   "name": "trademark-knockout",
+   "title": "Trademark Knockout",
+   "url": "https://trademark-knockout.vercel.app/mcp",
+   "site": "https://trademark-knockout.vercel.app",
+   "support": "https://trademark-knockout.vercel.app/support",
+   "privacy": "https://trademark-knockout.vercel.app/privacy",
    "short": "Knockout-search a proposed brand name against the US trademark register, then see how examiners treat names like it.",
-   "about": "Trademark Knockout searches live and pending US federal trademarks for marks that could conflict with a proposed name, ranked by how close the mark looks, sounds and reads and how close the goods are, from the USPTO's own bulk files. The plugin adds the knockout workflow a trademark professional runs: search, open the closest records, read how examiners treated comparable applications, and save a report for an attorney. Not legal advice and never a clearance opinion.",
+   "about": "Trademark Knockout searches live and pending US federal trademarks for marks that could conflict with a proposed name, ranked by how close the mark looks, sounds and reads and how close the goods are, from the USPTO's own bulk files. The plugin adds the knockout workflow a trademark professional runs: search, open the closest records, read how examiners treated comparable applications, and save a report for an attorney. Not legal advice and never a clearance opinion. A free Trademark Knockout account is needed; sign in when Claude asks.",
    "independent": "Independent; not affiliated with the USPTO.",
-   "keywords": ["trademark", "brand name", "uspto", "knockout search", "naming"]},
-  {"name": "predicate-finder", "title": "Predicate Finder", "url": "https://predicatefinder.vercel.app/mcp", "site": "https://predicatefinder.vercel.app",
-   "support": "https://predicatefinder.vercel.app/support", "privacy": "https://predicatefinder.vercel.app/privacy",
+   "keywords": [
+    "trademark",
+    "brand name",
+    "uspto",
+    "knockout search",
+    "naming"
+   ]
+  },
+  {
+   "name": "predicate-finder",
+   "title": "Predicate Finder",
+   "url": "https://predicatefinder.vercel.app/mcp",
+   "site": "https://predicatefinder.vercel.app",
+   "support": "https://predicatefinder.vercel.app/support",
+   "privacy": "https://predicatefinder.vercel.app/privacy",
    "short": "Find the FDA product code and candidate 510(k) predicates for a new medical device, with their summaries and recalls.",
    "about": "Predicate Finder is the public-record research a regulatory affairs person does before a 510(k): the product code a device falls in, the cleared devices that are candidate predicates, what their 510(k) summaries say, their predicate lineage and their recalls. The plugin adds the order a regulatory professional works in and the bar for a predicate shortlist. Research from the public record, not regulatory advice.",
    "independent": "Independent; not affiliated with or endorsed by the U.S. Food and Drug Administration.",
-   "keywords": ["fda", "510(k)", "medical device", "predicate", "regulatory affairs"]},
-  {"name": "export-classify", "title": "Export Classify", "url": "https://export-classify.vercel.app/mcp", "site": "https://export-classify.vercel.app",
-   "support": "https://export-classify.vercel.app/support", "privacy": "https://export-classify.vercel.app/privacy",
+   "keywords": [
+    "fda",
+    "510(k)",
+    "medical device",
+    "predicate",
+    "regulatory affairs"
+   ]
+  },
+  {
+   "name": "export-classify",
+   "title": "Export Classify",
+   "url": "https://export-classify.vercel.app/mcp",
+   "site": "https://export-classify.vercel.app",
+   "support": "https://export-classify.vercel.app/support",
+   "privacy": "https://export-classify.vercel.app/privacy",
    "short": "Work an item through the Commerce Control List to candidate ECCNs, then licence needs by destination and party screening.",
    "about": "Export Classify puts the U.S. export control regulations in front of Claude: the Commerce Control List with its deciding paragraphs verbatim, the Country Chart, license exceptions, the U.S. Munitions List and the Consolidated Screening List. The plugin adds the order of review a trade compliance person follows, from jurisdiction to candidate ECCNs read against the item's specs, to licence by destination and screening the buyer. Not legal advice and not a classification determination.",
    "independent": "Independent; not affiliated with the Bureau of Industry and Security or any government agency.",
-   "keywords": ["export controls", "eccn", "ear", "itar", "trade compliance"]},
-  {"name": "h2a-precheck", "title": "H-2A Precheck", "url": "https://h2a-precheck.vercel.app/mcp", "site": "https://h2a-precheck.vercel.app",
-   "support": "https://h2a-precheck.vercel.app/support", "privacy": "https://h2a-precheck.vercel.app/privacy",
+   "keywords": [
+    "export controls",
+    "eccn",
+    "ear",
+    "itar",
+    "trade compliance"
+   ]
+  },
+  {
+   "name": "h2a-precheck",
+   "title": "H-2A Precheck",
+   "url": "https://h2a-precheck.vercel.app/mcp",
+   "site": "https://h2a-precheck.vercel.app",
+   "support": "https://h2a-precheck.vercel.app/support",
+   "privacy": "https://h2a-precheck.vercel.app/privacy",
    "short": "Check a draft H-2A job order term by term against the rules, the AEWR and past orders before it is filed.",
    "about": "H-2A Precheck checks a draft H-2A job order from public records: each required term against 20 CFR 655 subpart B and the state's adverse effect wage rate, the most similar past orders and what happened to them, and the appeal decisions on denials that turned on the same terms. The plugin adds the loop that makes the check complete: fill every needs_info term, re-run, and finish with the filing dates. Not legal advice.",
    "independent": "Independent; not affiliated with the U.S. Department of Labor.",
-   "keywords": ["h-2a", "farm labor", "job order", "aewr", "agriculture"]},
-  {"name": "label-precheck", "title": "Label Precheck", "url": "https://label-precheck.vercel.app/mcp", "site": "https://label-precheck.vercel.app",
-   "support": "https://label-precheck.vercel.app/support", "privacy": "https://label-precheck.vercel.app/privacy",
+   "keywords": [
+    "h-2a",
+    "farm labor",
+    "job order",
+    "aewr",
+    "agriculture"
+   ]
+  },
+  {
+   "name": "label-precheck",
+   "title": "Label Precheck",
+   "url": "https://label-precheck.vercel.app/mcp",
+   "site": "https://label-precheck.vercel.app",
+   "support": "https://label-precheck.vercel.app/support",
+   "privacy": "https://label-precheck.vercel.app/privacy",
    "short": "Check an alcohol label's text against the TTB rules and see approved labels like it before you file for a COLA.",
    "about": "Label Precheck checks a US alcohol beverage label's text and fields against 27 CFR parts 4, 5, 7 and 16, with the regulation's own words and citation on every finding, and shows labels TTB has already approved. The plugin adds the review a compliance person runs before filing: what must be fixed, kept apart from what a person has to check on the artwork, then approved labels worded like it. Not legal advice.",
    "independent": "Independent; not affiliated with the Alcohol and Tobacco Tax and Trade Bureau.",
-   "keywords": ["ttb", "cola", "alcohol label", "wine", "spirits", "beer"]},
-  {"name": "objection-forecast", "title": "Objection Forecast", "url": "https://objection-forecast.vercel.app/mcp", "site": "https://objection-forecast.vercel.app",
-   "support": "https://objection-forecast.vercel.app/support", "privacy": "https://objection-forecast.vercel.app/privacy",
+   "keywords": [
+    "ttb",
+    "cola",
+    "alcohol label",
+    "wine",
+    "spirits",
+    "beer"
+   ]
+  },
+  {
+   "name": "objection-forecast",
+   "title": "Objection Forecast",
+   "url": "https://objection-forecast.vercel.app/mcp",
+   "site": "https://objection-forecast.vercel.app",
+   "support": "https://objection-forecast.vercel.app/support",
+   "privacy": "https://objection-forecast.vercel.app/privacy",
    "short": "See the objections state reviewers raised on insurance filings like yours, and turn them into a pre-filing checklist.",
    "about": "Objection Forecast reads past insurance rate, rule and form filings and the objection letters state reviewers sent on them, from public SERFF Filing Access records (personal auto in Texas and California today). The plugin adds the pre-filing review: forecast the objection topics, read the closest past filings, turn the asks into a checklist, then check the reviewer and the timeline. Not legal or actuarial advice.",
    "independent": "Independent; not affiliated with SERFF, the NAIC or any state department of insurance.",
-   "keywords": ["insurance", "rate filing", "serff", "objection letter", "compliance"]},
-  {"name": "criteria-check", "title": "Criteria Check", "url": "https://criteria-check.vercel.app/mcp", "site": "https://criteria-check.vercel.app",
-   "support": "https://criteria-check.vercel.app/support", "privacy": "https://criteria-check.vercel.app/privacy",
+   "keywords": [
+    "insurance",
+    "rate filing",
+    "serff",
+    "objection letter",
+    "compliance"
+   ]
+  },
+  {
+   "name": "criteria-check",
+   "title": "Criteria Check",
+   "url": "https://criteria-check.vercel.app/mcp",
+   "site": "https://criteria-check.vercel.app",
+   "support": "https://criteria-check.vercel.app/support",
+   "privacy": "https://criteria-check.vercel.app/privacy",
    "short": "Walk an EB-1A or NIW case criterion by criterion against how the AAO ruled on evidence like it.",
    "about": "Criteria Check shows how the USCIS Administrative Appeals Office ruled on evidence like the person's, criterion by criterion, for EB-1A extraordinary ability and the EB-2 national interest waiver. The plugin adds the walk a careful preparer does: every claimed criterion, the reasons similar evidence failed, then the final merits step, with the base-rate caveat said plainly. Not legal advice.",
    "independent": "Independent; not affiliated with USCIS, the AAO or the Department of Homeland Security.",
-   "keywords": ["eb-1a", "niw", "immigration", "uscis", "aao"]},
-  {"name": "radio-precheck", "title": "Radio Precheck", "url": "https://radio-precheck.vercel.app/mcp", "site": "https://radio-precheck.vercel.app",
-   "support": "https://radio-precheck.vercel.app/support", "privacy": "https://radio-precheck.vercel.app/privacy",
+   "keywords": [
+    "eb-1a",
+    "niw",
+    "immigration",
+    "uscis",
+    "aao"
+   ]
+  },
+  {
+   "name": "radio-precheck",
+   "title": "Radio Precheck",
+   "url": "https://radio-precheck.vercel.app/mcp",
+   "site": "https://radio-precheck.vercel.app",
+   "support": "https://radio-precheck.vercel.app/support",
+   "privacy": "https://radio-precheck.vercel.app/privacy",
    "short": "Turn a radio device's specs into an FCC compliance plan: rules, tests, authorization route, RF exposure, labels and similar grants.",
    "about": "Radio Precheck maps a device's radio specs to the FCC rules that apply, read from eCFR, the tests a lab will run, the authorization route, the RF exposure screen, the label text, and the equipment authorizations the FCC has granted for similar devices. The plugin adds the plan a hardware team needs before booking a lab, built in one pass from those tools. Not a grant and not engineering advice.",
    "independent": "Independent; not affiliated with or endorsed by the Federal Communications Commission.",
-   "keywords": ["fcc", "radio", "certification", "hardware", "rf exposure"]},
-  {"name": "trading-harness", "title": "Trading Harness", "url": "https://trading-harness-mcp.vercel.app/mcp", "site": "https://trading-harness-mcp.vercel.app",
-   "support": "mailto:aidan@brickandmortar.dev", "privacy": "https://trading-harness-mcp.vercel.app/privacy",
+   "keywords": [
+    "fcc",
+    "radio",
+    "certification",
+    "hardware",
+    "rf exposure"
+   ]
+  },
+  {
+   "name": "trading-harness",
+   "title": "Trading Harness",
+   "url": "https://trading-harness-mcp.vercel.app/mcp",
+   "site": "https://trading-harness-mcp.vercel.app",
+   "support": "mailto:aidan@brickandmortar.dev",
+   "privacy": "https://trading-harness-mcp.vercel.app/privacy",
    "short": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.",
    "about": "Trading Harness calculates and never trades: owner-earnings valuation and the reverse DCF from a company's SEC filings, and arithmetic on the person's own broker exports (realized P&L, stop coverage, rebalancing, wash sales). The plugin adds the valuation sequence that keeps a single verdict honest and the order for reviewing a book. Not investment advice.",
    "independent": "Independent; not affiliated with the SEC or any broker.",
-   "keywords": ["valuation", "stocks", "owner earnings", "sec filings", "portfolio"]},
-  {"name": "exempt-precheck", "title": "Exempt Precheck", "url": "https://exempt-precheck.vercel.app/mcp", "site": "https://exempt-precheck.vercel.app",
-   "support": "https://exempt-precheck.vercel.app/support", "privacy": "https://exempt-precheck.vercel.app/privacy",
+   "keywords": [
+    "valuation",
+    "stocks",
+    "owner earnings",
+    "sec filings",
+    "portfolio"
+   ]
+  },
+  {
+   "name": "exempt-precheck",
+   "title": "Exempt Precheck",
+   "url": "https://exempt-precheck.vercel.app/mcp",
+   "site": "https://exempt-precheck.vercel.app",
+   "support": "https://exempt-precheck.vercel.app/support",
+   "privacy": "https://exempt-precheck.vercel.app/privacy",
    "short": "Before filing Form 1023: see why the IRS turned down organizations like yours, check your articles, and pick the right form.",
    "about": "Exempt Precheck reads the IRS's public exemption letters and its exempt-organization files. The plugin adds the review a nonprofit founder or their accountant runs before filing for tax exemption: the denials on organizations like theirs, the grounds their own description could avoid, the clauses their articles need, and which form to file. Not legal or tax advice.",
    "independent": "Independent; not affiliated with the Internal Revenue Service.",
-   "keywords": ["nonprofit", "501(c)(3)", "form 1023", "irs", "tax exempt"]},
-  {"name": "travel-intelligence", "title": "Travel Intelligence", "url": "https://travelintelligence.vercel.app/mcp", "site": "https://travelintelligence.vercel.app",
-   "support": "https://travelintelligence.vercel.app/support", "privacy": "https://travelintelligence.vercel.app/privacy",
+   "keywords": [
+    "nonprofit",
+    "501(c)(3)",
+    "form 1023",
+    "irs",
+    "tax exempt"
+   ]
+  },
+  {
+   "name": "travel-intelligence",
+   "title": "Travel Intelligence",
+   "url": "https://travelintelligence.vercel.app/mcp",
+   "site": "https://travelintelligence.vercel.app",
+   "support": "https://travelintelligence.vercel.app/support",
+   "privacy": "https://travelintelligence.vercel.app/privacy",
    "short": "For travel advisors: research a destination for a client brief, compare hotels, and check an itinerary actually works.",
    "about": "Travel Intelligence gives travel advisors verified data for covered European cities, from attributable sources and deterministic calculations, grouped by evidence tier. The plugin adds an advisor's workflow from client brief to a checked day-by-day plan: research the destination, shortlist and compare hotels, draft the days, then validate the itinerary before it goes to the client. A Travel Intelligence account is needed; sign in when Claude asks.",
    "independent": "Independent.",
-   "keywords": ["travel", "travel advisor", "itinerary", "hotels", "europe"]},
-  {"name": "comment-letter-check", "title": "Comment Letter Check", "url": "https://comment-letter-check.vercel.app/mcp", "site": "https://comment-letter-check.vercel.app",
-   "support": "https://comment-letter-check.vercel.app/support", "privacy": "https://comment-letter-check.vercel.app/privacy",
+   "keywords": [
+    "travel",
+    "travel advisor",
+    "itinerary",
+    "hotels",
+    "europe"
+   ]
+  },
+  {
+   "name": "comment-letter-check",
+   "title": "Comment Letter Check",
+   "url": "https://comment-letter-check.vercel.app/mcp",
+   "site": "https://comment-letter-check.vercel.app",
+   "support": "https://comment-letter-check.vercel.app/support",
+   "privacy": "https://comment-letter-check.vercel.app/privacy",
    "short": "Check a draft disclosure against the SEC staff comments issued on disclosures like it, before you file.",
    "about": "Comment Letter Check reads the SEC Division of Corporation Finance's public comment letters and the company responses, split into numbered comments with the company's answer to each. The plugin adds the pre-filing review a securities lawyer or reporting team runs: find the comments on similar disclosures, turn them into a checklist, and see how companies answered. Not legal or accounting advice.",
    "independent": "Independent; not affiliated with the U.S. Securities and Exchange Commission.",
-   "keywords": ["sec", "comment letters", "disclosure", "10-k", "securities"]}
+   "keywords": [
+    "sec",
+    "comment letters",
+    "disclosure",
+    "10-k",
+    "securities"
+   ]
+  }
  ]
 }

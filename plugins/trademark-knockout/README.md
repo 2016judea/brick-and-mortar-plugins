@@ -4,7 +4,7 @@
 
 Knockout-search a proposed brand name against the US trademark register, then see how examiners treat names like it.
 
-Trademark Knockout searches live and pending US federal trademarks for marks that could conflict with a proposed name, ranked by how close the mark looks, sounds and reads and how close the goods are, from the USPTO's own bulk files. The plugin adds the knockout workflow a trademark professional runs: search, open the closest records, read how examiners treated comparable applications, and save a report for an attorney. Not legal advice and never a clearance opinion.
+Trademark Knockout searches live and pending US federal trademarks for marks that could conflict with a proposed name, ranked by how close the mark looks, sounds and reads and how close the goods are, from the USPTO's own bulk files. The plugin adds the knockout workflow a trademark professional runs: search, open the closest records, read how examiners treated comparable applications, and save a report for an attorney. Not legal advice and never a clearance opinion. A free Trademark Knockout account is needed; sign in when Claude asks.
 
 ## Commands
 

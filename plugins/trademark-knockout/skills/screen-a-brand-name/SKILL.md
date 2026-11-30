@@ -28,3 +28,5 @@ A knockout search finds the obvious conflicts early, before money goes into a na
 - Change a score, date or status from how it was returned.
 
 For anything they will rely on, suggest a trademark attorney review the report.
+
+Trademark Knockout needs a free account: when the connector asks the person to sign in, give them the link and wait.
