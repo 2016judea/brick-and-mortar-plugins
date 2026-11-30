@@ -15,10 +15,10 @@ Filed at claude.ai/directory/manage > Submit new > **Plugin bundle**, one submis
 
 | # | Plugin | Plugin path | Server URL | Connector listing | Personal data | Live test 2026-11-29 | Status |
 |---|---|---|---|---|---|---|---|
-| 1 | Appeal the Denial | `plugins/appeal-the-denial` | https://appeal-the-denial.vercel.app/mcp | published | Yes: the person pastes their own denial letter, which can hold health details; the plugin passes it to the declared connector only and stores nothing. | green | not yet filed |
-| 2 | Trademark Knockout | `plugins/trademark-knockout` | https://trademark-knockout.vercel.app/mcp | published | No | loaded, sign-in gated | not yet filed |
-| 3 | Trading Harness | `plugins/trading-harness` | https://trading-harness-mcp.vercel.app/mcp | published | Yes: the person pastes their own broker exports; the plugin passes them to the declared connector only and stores nothing. | green | not yet filed |
-| 4 | Travel Intelligence | `plugins/travel-intelligence` | https://travelintelligence.vercel.app/mcp | published | No | loaded, sign-in gated | not yet filed |
+| 1 | Appeal the Denial | `plugins/appeal-the-denial` | https://appeal-the-denial.vercel.app/mcp | published | Yes: the person pastes their own denial letter, which can hold health details; the plugin passes it to the declared connector only and stores nothing. | green | filed 2026-11-30: scan passed, Publish requested, waiting for an Anthropic reviewer (`/directory/manage/plugins/3ea29b7b-c0ae-44e6-b268-0d4c2bd7483e`) |
+| 2 | Trademark Knockout | `plugins/trademark-knockout` | https://trademark-knockout.vercel.app/mcp | published | No | loaded, sign-in gated | filed 2026-11-30: scan passed, Publish requested, waiting for an Anthropic reviewer (`/directory/manage/plugins/82a1d561-7d9e-4c90-9aec-3a34e0695a64`) |
+| 3 | Trading Harness | `plugins/trading-harness` | https://trading-harness-mcp.vercel.app/mcp | published | Yes: the person pastes their own broker exports; the plugin passes them to the declared connector only and stores nothing. | green | filed 2026-11-30: scan passed, Publish requested, waiting for an Anthropic reviewer (`/directory/manage/plugins/3d905cf4-7353-4f75-876d-2204044513e2`) |
+| 4 | Travel Intelligence | `plugins/travel-intelligence` | https://travelintelligence.vercel.app/mcp | published | No | loaded, sign-in gated | filed 2026-11-30: scan passed, Publish requested, waiting for an Anthropic reviewer (`/directory/manage/plugins/f5adba7e-f911-46a0-aeea-3403242be8de`) |
 | 5 | Substack in Print | `plugins/substack-in-print` | https://substack-magazine.vercel.app/mcp | in_review | No | green | not yet filed |
 | 6 | Bid Basis | `plugins/bid-basis` | https://bid-basis.vercel.app/mcp | in_review | No | loaded, sign-in gated | not yet filed |
 | 7 | Label Precheck | `plugins/label-precheck` | https://label-precheck.vercel.app/mcp | in_review | No | green | not yet filed |
@@ -27,10 +27,16 @@ Filed at claude.ai/directory/manage > Submit new > **Plugin bundle**, one submis
 | 10 | H-2A Precheck | `plugins/h2a-precheck` | https://h2a-precheck.vercel.app/mcp | custom_only | No | green | not yet filed |
 | 11 | Objection Forecast | `plugins/objection-forecast` | https://objection-forecast.vercel.app/mcp | custom_only | No | green | not yet filed |
 | 12 | Criteria Check | `plugins/criteria-check` | https://criteria-check.vercel.app/mcp | custom_only | The person describes their own evidence; the plugin passes it to the declared connector only and stores nothing. | green | not yet filed |
-| 13 | Radio Precheck | `plugins/radio-precheck` | https://radio-precheck.vercel.app/mcp | custom_only | No | green | not yet filed |
+| 13 | Radio Precheck | `plugins/radio-precheck` | https://radio-precheck.vercel.app/mcp | published | No | green | filed 2026-11-30: scan passed, Publish requested, waiting for an Anthropic reviewer (`/directory/manage/plugins/83288eff-7dce-42ff-9ed3-3c5a2c8208fe`) |
 | 14 | Exempt Precheck | `plugins/exempt-precheck` | https://exempt-precheck.vercel.app/mcp | custom_only | No personal data beyond what the person chooses to describe about their organization. | green | not yet filed |
 | 15 | Comment Letter Check | `plugins/comment-letter-check` | https://comment-letter-check.vercel.app/mcp | custom_only | No | green | not yet filed |
 | 16 | Fair Line | repo `2016judea/fair-line-plugin`, path empty | https://fair-line.vercel.app/mcp | in_review | No | built 2026-11-23, not re-tested | not yet filed |
+
+## Filed 2026-11-30
+
+Five plugins whose connectors read Published (the other five daily slots were held for the clipping plugins). Filed from Aidan's Chrome by pid, one background tab. Each: Validate passed (warnings only: `privacyPolicyUrl`/`supportUrl`/`repository`/`documentationUrl` are directory-only fields), data handling per the table, four acknowledgements, Submit; the security scan passed within ~3 minutes and Publish was pressed, which records a request for the Anthropic reviewer. First versions never auto-publish. The plugin Settings tab has no connector-pairing control; pairing is not offered in the portal as of this date. "Collects or transmits user data" is on by default (they call remote MCP servers).
+
+Not filed yet (due 2026-12-01): the ten without a Published connector, and Fair Line.
 
 ## Test cases for the portal
 
