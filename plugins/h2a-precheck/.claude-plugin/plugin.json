@@ -1,0 +1,19 @@
+{
+  "name": "h2a-precheck",
+  "displayName": "H-2A Precheck",
+  "version": "1.0.0",
+  "description": "Check a draft H-2A job order term by term against the rules, the AEWR and past orders before it is filed.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://h2a-precheck.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "h-2a",
+    "farm labor",
+    "job order",
+    "aewr",
+    "agriculture"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "exempt-precheck",
+  "displayName": "Exempt Precheck",
+  "version": "1.0.0",
+  "description": "Before filing Form 1023: see why the IRS turned down organizations like yours, check your articles, and pick the right form.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://exempt-precheck.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "nonprofit",
+    "501(c)(3)",
+    "form 1023",
+    "irs",
+    "tax exempt"
+  ]
+}

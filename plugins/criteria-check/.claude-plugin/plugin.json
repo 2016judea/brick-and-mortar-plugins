@@ -1,0 +1,19 @@
+{
+  "name": "criteria-check",
+  "displayName": "Criteria Check",
+  "version": "1.0.0",
+  "description": "Walk an EB-1A or NIW case criterion by criterion against how the AAO ruled on evidence like it.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://criteria-check.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "eb-1a",
+    "niw",
+    "immigration",
+    "uscis",
+    "aao"
+  ]
+}

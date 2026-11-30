@@ -1,0 +1,19 @@
+{
+  "name": "travel-intelligence",
+  "displayName": "Travel Intelligence",
+  "version": "1.0.0",
+  "description": "For travel advisors: research a destination for a client brief, compare hotels, and check an itinerary actually works.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://travelintelligence.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "travel",
+    "travel advisor",
+    "itinerary",
+    "hotels",
+    "europe"
+  ]
+}

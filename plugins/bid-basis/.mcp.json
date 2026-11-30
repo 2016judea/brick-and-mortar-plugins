@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bid-basis": {
+      "type": "http",
+      "url": "https://bid-basis.vercel.app/mcp"
+    }
+  }
+}

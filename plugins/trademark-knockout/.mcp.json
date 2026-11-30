@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trademark-knockout": {
+      "type": "http",
+      "url": "https://trademark-knockout.vercel.app/mcp"
+    }
+  }
+}

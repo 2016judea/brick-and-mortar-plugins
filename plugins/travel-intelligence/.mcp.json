@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "travel-intelligence": {
+      "type": "http",
+      "url": "https://travelintelligence.vercel.app/mcp"
+    }
+  }
+}

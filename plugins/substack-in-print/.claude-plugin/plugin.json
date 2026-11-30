@@ -1,0 +1,19 @@
+{
+  "name": "substack-in-print",
+  "displayName": "Substack in Print",
+  "version": "1.0.0",
+  "description": "Turn a Substack into a printed magazine with a public-domain artist in residence.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://substack-magazine.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "substack",
+    "magazine",
+    "print",
+    "public domain art",
+    "newsletter"
+  ]
+}

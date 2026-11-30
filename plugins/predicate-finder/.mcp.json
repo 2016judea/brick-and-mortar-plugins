@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "predicate-finder": {
+      "type": "http",
+      "url": "https://predicatefinder.vercel.app/mcp"
+    }
+  }
+}

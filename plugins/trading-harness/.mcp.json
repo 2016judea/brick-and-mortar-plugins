@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trading-harness": {
+      "type": "http",
+      "url": "https://trading-harness-mcp.vercel.app/mcp"
+    }
+  }
+}

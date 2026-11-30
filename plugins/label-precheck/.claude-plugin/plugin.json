@@ -1,0 +1,20 @@
+{
+  "name": "label-precheck",
+  "displayName": "Label Precheck",
+  "version": "1.0.0",
+  "description": "Check an alcohol label's text against the TTB rules and see approved labels like it before you file for a COLA.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://label-precheck.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "ttb",
+    "cola",
+    "alcohol label",
+    "wine",
+    "spirits",
+    "beer"
+  ]
+}

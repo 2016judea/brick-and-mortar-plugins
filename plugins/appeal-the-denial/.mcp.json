@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appeal-the-denial": {
+      "type": "http",
+      "url": "https://appeal-the-denial.vercel.app/mcp"
+    }
+  }
+}

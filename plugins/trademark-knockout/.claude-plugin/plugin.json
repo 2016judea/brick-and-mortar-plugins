@@ -1,0 +1,19 @@
+{
+  "name": "trademark-knockout",
+  "displayName": "Trademark Knockout",
+  "version": "1.0.0",
+  "description": "Knockout-search a proposed brand name against the US trademark register, then see how examiners treat names like it.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://trademark-knockout.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "trademark",
+    "brand name",
+    "uspto",
+    "knockout search",
+    "naming"
+  ]
+}

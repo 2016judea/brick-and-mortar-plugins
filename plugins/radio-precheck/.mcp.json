@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "radio-precheck": {
+      "type": "http",
+      "url": "https://radio-precheck.vercel.app/mcp"
+    }
+  }
+}

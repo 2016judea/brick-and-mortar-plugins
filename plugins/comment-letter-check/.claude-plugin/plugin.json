@@ -1,0 +1,19 @@
+{
+  "name": "comment-letter-check",
+  "displayName": "Comment Letter Check",
+  "version": "1.0.0",
+  "description": "Check a draft disclosure against the SEC staff comments issued on disclosures like it, before you file.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://comment-letter-check.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "sec",
+    "comment letters",
+    "disclosure",
+    "10-k",
+    "securities"
+  ]
+}

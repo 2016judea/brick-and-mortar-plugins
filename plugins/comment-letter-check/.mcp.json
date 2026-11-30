@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "comment-letter-check": {
+      "type": "http",
+      "url": "https://comment-letter-check.vercel.app/mcp"
+    }
+  }
+}

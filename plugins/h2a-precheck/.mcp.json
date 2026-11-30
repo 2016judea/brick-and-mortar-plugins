@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "h2a-precheck": {
+      "type": "http",
+      "url": "https://h2a-precheck.vercel.app/mcp"
+    }
+  }
+}

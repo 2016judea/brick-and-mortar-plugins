@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "criteria-check": {
+      "type": "http",
+      "url": "https://criteria-check.vercel.app/mcp"
+    }
+  }
+}

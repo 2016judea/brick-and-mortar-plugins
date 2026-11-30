@@ -1,0 +1,19 @@
+{
+  "name": "objection-forecast",
+  "displayName": "Objection Forecast",
+  "version": "1.0.0",
+  "description": "See the objections state reviewers raised on insurance filings like yours, and turn them into a pre-filing checklist.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://objection-forecast.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "insurance",
+    "rate filing",
+    "serff",
+    "objection letter",
+    "compliance"
+  ]
+}

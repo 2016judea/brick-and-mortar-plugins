@@ -1,0 +1,19 @@
+{
+  "name": "bid-basis",
+  "displayName": "Bid Basis",
+  "version": "1.0.0",
+  "description": "Check a construction estimate against prevailing wages, producer price indexes and tariffs, with a cited backup sheet.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://bid-basis.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "construction",
+    "estimating",
+    "prevailing wage",
+    "davis-bacon",
+    "ppi"
+  ]
+}

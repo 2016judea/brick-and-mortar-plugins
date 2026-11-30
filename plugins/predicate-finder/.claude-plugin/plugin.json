@@ -1,0 +1,19 @@
+{
+  "name": "predicate-finder",
+  "displayName": "Predicate Finder",
+  "version": "1.0.0",
+  "description": "Find the FDA product code and candidate 510(k) predicates for a new medical device, with their summaries and recalls.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://predicatefinder.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "fda",
+    "510(k)",
+    "medical device",
+    "predicate",
+    "regulatory affairs"
+  ]
+}

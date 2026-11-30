@@ -1,0 +1,19 @@
+{
+  "name": "radio-precheck",
+  "displayName": "Radio Precheck",
+  "version": "1.0.0",
+  "description": "Turn a radio device's specs into an FCC compliance plan: rules, tests, authorization route, RF exposure, labels and similar grants.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://radio-precheck.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "fcc",
+    "radio",
+    "certification",
+    "hardware",
+    "rf exposure"
+  ]
+}

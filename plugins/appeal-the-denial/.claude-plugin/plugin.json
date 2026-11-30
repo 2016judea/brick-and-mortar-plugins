@@ -1,0 +1,19 @@
+{
+  "name": "appeal-the-denial",
+  "displayName": "Appeal the Denial",
+  "version": "1.0.0",
+  "description": "Read a health insurance denial and get every appeal deadline and a draft appeal letter.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://appeal-the-denial.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "health insurance",
+    "denial",
+    "appeal",
+    "prior authorization",
+    "external review"
+  ]
+}

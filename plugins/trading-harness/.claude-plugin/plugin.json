@@ -1,0 +1,19 @@
+{
+  "name": "trading-harness",
+  "displayName": "Trading Harness",
+  "version": "1.0.0",
+  "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://trading-harness-mcp.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "valuation",
+    "stocks",
+    "owner earnings",
+    "sec filings",
+    "portfolio"
+  ]
+}

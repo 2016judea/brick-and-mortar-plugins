@@ -1,0 +1,141 @@
+{
+  "name": "brick-and-mortar",
+  "owner": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "metadata": {
+    "description": "Brick & Mortar plugins for Claude: each one pairs a Brick & Mortar connector with skills that say how to use it well.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "substack-in-print",
+      "description": "Turn a Substack into a printed magazine with a public-domain artist in residence.",
+      "version": "1.0.0",
+      "source": "./plugins/substack-in-print",
+      "category": "productivity",
+      "homepage": "https://substack-magazine.vercel.app"
+    },
+    {
+      "name": "appeal-the-denial",
+      "description": "Read a health insurance denial and get every appeal deadline and a draft appeal letter.",
+      "version": "1.0.0",
+      "source": "./plugins/appeal-the-denial",
+      "category": "productivity",
+      "homepage": "https://appeal-the-denial.vercel.app"
+    },
+    {
+      "name": "bid-basis",
+      "description": "Check a construction estimate against prevailing wages, producer price indexes and tariffs, with a cited backup sheet.",
+      "version": "1.0.0",
+      "source": "./plugins/bid-basis",
+      "category": "productivity",
+      "homepage": "https://bid-basis.vercel.app"
+    },
+    {
+      "name": "trademark-knockout",
+      "description": "Knockout-search a proposed brand name against the US trademark register, then see how examiners treat names like it.",
+      "version": "1.0.0",
+      "source": "./plugins/trademark-knockout",
+      "category": "productivity",
+      "homepage": "https://trademark-knockout.vercel.app"
+    },
+    {
+      "name": "predicate-finder",
+      "description": "Find the FDA product code and candidate 510(k) predicates for a new medical device, with their summaries and recalls.",
+      "version": "1.0.0",
+      "source": "./plugins/predicate-finder",
+      "category": "productivity",
+      "homepage": "https://predicatefinder.vercel.app"
+    },
+    {
+      "name": "export-classify",
+      "description": "Work an item through the Commerce Control List to candidate ECCNs, then licence needs by destination and party screening.",
+      "version": "1.0.0",
+      "source": "./plugins/export-classify",
+      "category": "productivity",
+      "homepage": "https://export-classify.vercel.app"
+    },
+    {
+      "name": "h2a-precheck",
+      "description": "Check a draft H-2A job order term by term against the rules, the AEWR and past orders before it is filed.",
+      "version": "1.0.0",
+      "source": "./plugins/h2a-precheck",
+      "category": "productivity",
+      "homepage": "https://h2a-precheck.vercel.app"
+    },
+    {
+      "name": "label-precheck",
+      "description": "Check an alcohol label's text against the TTB rules and see approved labels like it before you file for a COLA.",
+      "version": "1.0.0",
+      "source": "./plugins/label-precheck",
+      "category": "productivity",
+      "homepage": "https://label-precheck.vercel.app"
+    },
+    {
+      "name": "objection-forecast",
+      "description": "See the objections state reviewers raised on insurance filings like yours, and turn them into a pre-filing checklist.",
+      "version": "1.0.0",
+      "source": "./plugins/objection-forecast",
+      "category": "productivity",
+      "homepage": "https://objection-forecast.vercel.app"
+    },
+    {
+      "name": "criteria-check",
+      "description": "Walk an EB-1A or NIW case criterion by criterion against how the AAO ruled on evidence like it.",
+      "version": "1.0.0",
+      "source": "./plugins/criteria-check",
+      "category": "productivity",
+      "homepage": "https://criteria-check.vercel.app"
+    },
+    {
+      "name": "radio-precheck",
+      "description": "Turn a radio device's specs into an FCC compliance plan: rules, tests, authorization route, RF exposure, labels and similar grants.",
+      "version": "1.0.0",
+      "source": "./plugins/radio-precheck",
+      "category": "productivity",
+      "homepage": "https://radio-precheck.vercel.app"
+    },
+    {
+      "name": "trading-harness",
+      "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.",
+      "version": "1.0.0",
+      "source": "./plugins/trading-harness",
+      "category": "productivity",
+      "homepage": "https://trading-harness-mcp.vercel.app"
+    },
+    {
+      "name": "exempt-precheck",
+      "description": "Before filing Form 1023: see why the IRS turned down organizations like yours, check your articles, and pick the right form.",
+      "version": "1.0.0",
+      "source": "./plugins/exempt-precheck",
+      "category": "productivity",
+      "homepage": "https://exempt-precheck.vercel.app"
+    },
+    {
+      "name": "travel-intelligence",
+      "description": "For travel advisors: research a destination for a client brief, compare hotels, and check an itinerary actually works.",
+      "version": "1.0.0",
+      "source": "./plugins/travel-intelligence",
+      "category": "productivity",
+      "homepage": "https://travelintelligence.vercel.app"
+    },
+    {
+      "name": "comment-letter-check",
+      "description": "Check a draft disclosure against the SEC staff comments issued on disclosures like it, before you file.",
+      "version": "1.0.0",
+      "source": "./plugins/comment-letter-check",
+      "category": "productivity",
+      "homepage": "https://comment-letter-check.vercel.app"
+    },
+    {
+      "name": "fair-line",
+      "description": "Is this NFL line worth it, and is this trend real or noise. Skills plus the Fair Line connector.",
+      "source": {
+        "source": "github",
+        "repo": "2016judea/fair-line-plugin"
+      }
+    }
+  ]
+}

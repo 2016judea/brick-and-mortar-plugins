@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "label-precheck": {
+      "type": "http",
+      "url": "https://label-precheck.vercel.app/mcp"
+    }
+  }
+}

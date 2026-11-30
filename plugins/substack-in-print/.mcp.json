@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "substack-in-print": {
+      "type": "http",
+      "url": "https://substack-magazine.vercel.app/mcp"
+    }
+  }
+}

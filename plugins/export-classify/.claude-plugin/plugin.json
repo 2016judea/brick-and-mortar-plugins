@@ -1,0 +1,19 @@
+{
+  "name": "export-classify",
+  "displayName": "Export Classify",
+  "version": "1.0.0",
+  "description": "Work an item through the Commerce Control List to candidate ECCNs, then licence needs by destination and party screening.",
+  "author": {
+    "name": "Brick and Mortar AI LLC",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "homepage": "https://export-classify.vercel.app",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": [
+    "export controls",
+    "eccn",
+    "ear",
+    "itar",
+    "trade compliance"
+  ]
+}
