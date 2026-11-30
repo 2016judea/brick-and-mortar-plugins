@@ -15,5 +15,6 @@
     "disclosure",
     "10-k",
     "securities"
-  ]
+  ],
+  "privacyPolicyUrl": "https://comment-letter-check.vercel.app/privacy"
 }

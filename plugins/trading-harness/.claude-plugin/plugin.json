@@ -15,5 +15,6 @@
     "owner earnings",
     "sec filings",
     "portfolio"
-  ]
+  ],
+  "privacyPolicyUrl": "https://trading-harness-mcp.vercel.app/privacy"
 }

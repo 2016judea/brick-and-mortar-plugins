@@ -15,5 +15,6 @@
     "form 1023",
     "irs",
     "tax exempt"
-  ]
+  ],
+  "privacyPolicyUrl": "https://exempt-precheck.vercel.app/privacy"
 }

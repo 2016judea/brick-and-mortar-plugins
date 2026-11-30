@@ -15,5 +15,6 @@
     "certification",
     "hardware",
     "rf exposure"
-  ]
+  ],
+  "privacyPolicyUrl": "https://radio-precheck.vercel.app/privacy"
 }

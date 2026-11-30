@@ -15,5 +15,6 @@
     "appeal",
     "prior authorization",
     "external review"
-  ]
+  ],
+  "privacyPolicyUrl": "https://appeal-the-denial.vercel.app/privacy.html"
 }

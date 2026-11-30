@@ -15,5 +15,6 @@
     "job order",
     "aewr",
     "agriculture"
-  ]
+  ],
+  "privacyPolicyUrl": "https://h2a-precheck.vercel.app/privacy"
 }

@@ -5,6 +5,7 @@ Filed at claude.ai/directory/manage > Submit new > **Plugin bundle**, one submis
 - **Repository:** `2016judea/brick-and-mortar-plugins` (public). **Branch:** leave empty (follows `main`).
 - **Plugin path:** `plugins/<name>` from the table below.
 - **Validate** must show no Blocking finding. Local `claude plugin validate plugins/<name>` passed for all 15 on 2026-11-29. A name built on someone else's brand (Substack in Print) may get a *Policy hold* for a reviewer: that is not a rejection.
+- **Icon:** each plugin carries its connector's 512 px icon at `.claude-plugin/icon.png` (added 2026-11-30). The portal takes the icon only once, at first save or submit, so it must be in the repo before Validate.
 - **Listing details** are read from `plugin.json` and the plugin README. To change them, edit `catalog.json`, run `python3 scripts/build.py`, push, Re-validate.
 - **Data handling:** reads or stores personal data: see the column (default: no). Sends data to services other than its declared connector: **No**. Keeps data: **No** (the plugin stores nothing; the connector's own privacy page covers the server). Intended for people under 18: **No**.
 - **Compliance:** contact email is the claude.ai account's; tick all four acknowledgements.

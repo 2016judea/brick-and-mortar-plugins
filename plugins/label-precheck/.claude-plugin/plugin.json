@@ -16,5 +16,6 @@
     "wine",
     "spirits",
     "beer"
-  ]
+  ],
+  "privacyPolicyUrl": "https://label-precheck.vercel.app/privacy"
 }

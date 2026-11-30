@@ -15,5 +15,6 @@
     "itinerary",
     "hotels",
     "europe"
-  ]
+  ],
+  "privacyPolicyUrl": "https://travelintelligence.vercel.app/privacy"
 }

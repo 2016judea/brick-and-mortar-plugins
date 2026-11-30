@@ -15,5 +15,6 @@
     "serff",
     "objection letter",
     "compliance"
-  ]
+  ],
+  "privacyPolicyUrl": "https://objection-forecast.vercel.app/privacy"
 }

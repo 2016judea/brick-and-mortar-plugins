@@ -98,6 +98,7 @@ def main():
             "homepage": p["site"],
             "license": "LicenseRef-All-Rights-Reserved",
             "keywords": p["keywords"],
+            "privacyPolicyUrl": p["privacy"],
         }
         write(d / ".claude-plugin" / "plugin.json", json.dumps(manifest, indent=2) + "\n")
         mcp = {"mcpServers": {p["name"]: {"type": "http", "url": p["url"]}}}

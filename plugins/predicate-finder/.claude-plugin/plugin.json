@@ -15,5 +15,6 @@
     "medical device",
     "predicate",
     "regulatory affairs"
-  ]
+  ],
+  "privacyPolicyUrl": "https://predicatefinder.vercel.app/privacy"
 }

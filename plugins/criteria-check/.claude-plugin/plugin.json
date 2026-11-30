@@ -15,5 +15,6 @@
     "immigration",
     "uscis",
     "aao"
-  ]
+  ],
+  "privacyPolicyUrl": "https://criteria-check.vercel.app/privacy"
 }
