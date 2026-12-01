@@ -99,8 +99,8 @@
     },
     {
       "name": "trading-harness",
-      "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.",
-      "version": "1.0.0",
+      "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed. Not professional tax or investment advice.",
+      "version": "1.0.1",
       "source": "./plugins/trading-harness",
       "category": "productivity",
       "homepage": "https://trading-harness-mcp.vercel.app"

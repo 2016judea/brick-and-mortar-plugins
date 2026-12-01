@@ -38,6 +38,12 @@ Five plugins whose connectors read Published (the other five daily slots were he
 
 Not filed yet (due 2026-12-01): the ten without a Published connector, and Fair Line.
 
+## Trading Harness review 2026-12-01: needs changes; v1.0.1 fix
+
+Finding read off the review page on 2026-12-01 (v1.0.0, 3eabc9f): **Personal tax answers, no not-advice statement** (blocking, only finding).
+
+v1.0.1 (skills only; no server change needed): a "Not professional tax or investment advice" statement in the plugin description, README, and both skills (`review-my-trades` adds it beside every wash-sale result; `value-a-stock` whenever the person is deciding a trade). "Never" sections became descriptive "Limits".
+
 ## Test cases for the portal
 
 Each plugin's command, run once on 2026-11-29 in a fresh `claude -p` session after `claude plugin marketplace add 2016judea/brick-and-mortar-plugins --scope project` and `claude plugin install <name>@brick-and-mortar --scope project`. Logs: `/private/tmp/plugin-tests/<name>/run.jsonl` (not kept).

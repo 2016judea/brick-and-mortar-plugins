@@ -11,7 +11,7 @@ A single fair-value number moves with the hurdle rate. The reading that holds up
 
 1. **Price and date.** The tools have no price feed. Get the current share price from the person, or one you can cite, and say what date it is from.
 2. **The record.** `as_reported_financials` for the last several years, exactly as filed. Point out anything unusual (a loss year, a big write-down, share count moving).
-3. **Owner earnings.** `owner_earnings_valuation` with the price. If the result has `refused` set, that is the answer: report its reason and stop. Do not compute a value yourself.
+3. **Owner earnings.** `owner_earnings_valuation` with the price. If the result has `refused` set, that is the answer: its reason is reported and the valuation ends there, with no value worked out by hand.
 4. **What the price requires.** `growth_priced_into_stock`: the reverse DCF at several required returns. This reading does not depend on the hurdle.
 5. **Against a benchmark.** `compare_valuations` with the company and one or two businesses Berkshire Hathaway owns in a comparable line (for example KO, AXP, AAPL), with their prices. At a 10% hurdle against a 5%+ long bond, the model reads most businesses as overvalued, Coca-Cola included; the gap against the benchmark is what tells you something.
 
@@ -20,9 +20,9 @@ A single fair-value number moves with the hurdle rate. The reading that holds up
 - First line: the expectations gap (growth the price requires minus growth delivered) and how it compares with the benchmark.
 - Then owner-earnings yield against the long bond with its date, and the value anchors per share.
 - Every number exactly as returned.
-- Say it is not investment advice when the person is deciding a trade.
+- A line that this is not professional investment or tax advice, whenever the person is deciding a trade.
 
-## Never
+## Limits
 
-- Estimate a number a tool did not return, or round one into a new figure.
-- Place, preview or stage an order. Trading Harness has no broker connection.
+- Every number comes from a tool result; none is estimated or rounded into a new figure.
+- Trading Harness has no broker connection: it places, previews and stages no orders.

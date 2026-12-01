@@ -4,7 +4,9 @@
 
 Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.
 
-Trading Harness calculates and never trades: owner-earnings valuation and the reverse DCF from a company's SEC filings, and arithmetic on the person's own broker exports (realized P&L, stop coverage, rebalancing, wash sales). The plugin adds the valuation sequence that keeps a single verdict honest and the order for reviewing a book. Not investment advice.
+Trading Harness calculates and never trades: owner-earnings valuation and the reverse DCF from a company's SEC filings, and arithmetic on the person's own broker exports (realized P&L, stop coverage, rebalancing, wash sales). The plugin adds the valuation sequence that keeps a single verdict honest and the order for reviewing a book.
+
+**Not professional tax or investment advice.** Trading Harness does arithmetic on public filings and on the files you bring. Its wash-sale, realized P&L and rebalance results are calculations, not tax, legal or investment advice; check anything you file or trade on with a qualified tax professional or adviser.
 
 ## Commands
 
