@@ -92,8 +92,8 @@ def main():
         manifest = {
             "name": p["name"],
             "displayName": p["title"],
-            "version": VERSION,
-            "description": p["short"],
+            "version": p.get("version", VERSION),
+            "description": p.get("description", p["short"]),
             "author": {"name": MP["owner"], "email": MP["email"]},
             "homepage": p["site"],
             "license": "LicenseRef-All-Rights-Reserved",
@@ -114,8 +114,8 @@ def main():
         write(d / "README.md", plugin_readme(p, d))
         entries.append({
             "name": p["name"],
-            "description": p["short"],
-            "version": VERSION,
+            "description": p.get("description", p["short"]),
+            "version": p.get("version", VERSION),
             "source": f"./plugins/{p['name']}",
             "category": "productivity",
             "homepage": p["site"],

@@ -1,8 +1,8 @@
 {
   "name": "trading-harness",
   "displayName": "Trading Harness",
-  "version": "1.0.0",
-  "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed.",
+  "version": "1.0.1",
+  "description": "Value a company from its SEC filings and check your own broker exports, with every number calculated, never guessed. Not professional tax or investment advice.",
   "author": {
     "name": "Brick and Mortar AI LLC",
     "email": "aidan@brickandmortar.dev"
