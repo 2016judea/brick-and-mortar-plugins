@@ -1,5 +1,7 @@
 # Plugin directory submission kit: Brick & Mortar plugins
 
+> 2026-12-15: the plugins for Bid Basis, Label Precheck, Predicate Finder, Export Classify, H-2A Precheck, Objection Forecast, Criteria Check, Radio Precheck, Exempt Precheck and Comment Letter Check were removed. Their servers were deleted from Vercel (no real use). Their rows below are history.
+
 Filed at claude.ai/directory/manage > Submit new > **Plugin bundle**, one submission per plugin folder (the portal refuses a marketplace with several plugins as one). Rules read 2026-11-29 from claude.com/docs/plugins/submit.md and pre-submission-checklist.md.
 
 - **Repository:** `2016judea/brick-and-mortar-plugins` (public). **Branch:** leave empty (follows `main`).

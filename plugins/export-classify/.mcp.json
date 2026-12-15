@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "export-classify": {
-      "type": "http",
-      "url": "https://export-classify.vercel.app/mcp"
-    }
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "exempt-precheck": {
-      "type": "http",
-      "url": "https://exempt-precheck.vercel.app/mcp"
-    }
-  }
-}

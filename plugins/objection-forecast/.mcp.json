@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "objection-forecast": {
-      "type": "http",
-      "url": "https://objection-forecast.vercel.app/mcp"
-    }
-  }
-}
